@@ -14,6 +14,25 @@ Install `gh-my-pull-requests.user.js` with ScriptCat, Tampermonkey or Violentmon
 - Re-attaches after GitHub's client-side navigation.
 - No settings, no data collection.
 
+## Configuration
+
+None. The link id, target URL and label are constants at the top of the script.
+
+## Run and test
+
+- Syntax check: `node --check gh-my-pull-requests.user.js`
+- DOM fixture tests: `node --test navigation.test.cjs`
+
+The test file targets the older v1.0.6 ownership logic. Against the current v1.0.0 script, 34 of 47 tests fail. See `okf/commands.md`.
+
+## Project layout
+
+- `gh-my-pull-requests.user.js` - the userscript (install this file).
+- `gh-my-pull-requests-userscript.user.js` - identical copy under the old file name.
+- `navigation.test.cjs` - `node:test` suite with a fake DOM.
+- `okf/` - repository knowledge bundle.
+- `AGENTS.md` - agent instructions.
+
 ## Update
 
 `@updateURL` and `@downloadURL` point at raw `main`, so ScriptCat picks up new versions automatically.
