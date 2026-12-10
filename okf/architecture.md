@@ -22,5 +22,5 @@ A single IIFE in `gh-my-pull-requests.user.js` (v1.0.0). No build, no dependenci
 
 ## Files
 
-- `gh-my-pull-requests-userscript.user.js` is byte-identical to the main script (checked with `cmp`).
-- `navigation.test.cjs` loads the `-userscript` copy into `node:vm` with a strict fake DOM.
+- `gh-my-pull-requests.user.js` is the only script file. The catalog, README and `@updateURL` use it.
+- `navigation.test.cjs` loads `gh-my-pull-requests.user.js` into `node:vm` with a strict fake DOM.

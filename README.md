@@ -28,7 +28,6 @@ The test file targets the older v1.0.6 ownership logic. Against the current v1.0
 ## Project layout
 
 - `gh-my-pull-requests.user.js` - the userscript (install this file).
-- `gh-my-pull-requests-userscript.user.js` - identical copy under the old file name.
 - `navigation.test.cjs` - `node:test` suite with a fake DOM.
 - `okf/` - repository knowledge bundle.
 - `AGENTS.md` - agent instructions.
